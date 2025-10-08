@@ -1,0 +1,93 @@
+.app {
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.menu-principal {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.titulo-app {
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  color: white;
+  text-align: center;
+  margin-bottom: 40px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  font-weight: 800;
+}
+
+.grid-modulos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 900px;
+  padding: 0 20px;
+}
+
+.boton-modulo {
+  border: none;
+  border-radius: 20px;
+  padding: 40px 20px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s;
+  min-height: 180px;
+}
+
+.emoji-modulo {
+  font-size: clamp(3rem, 8vw, 5rem);
+  line-height: 1;
+}
+
+.titulo-modulo {
+  font-size: clamp(1.2rem, 3vw, 1.8rem);
+  font-weight: 700;
+  color: white;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.contenedor-modulo {
+  width: 100%;
+  height: 100%;
+}
+
+/* Responsive para móviles pequeños */
+@media (max-width: 600px) {
+  .grid-modulos {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+  }
+  
+  .boton-modulo {
+    min-height: 150px;
+    padding: 30px 20px;
+  }
+  
+  .titulo-app {
+    margin-bottom: 30px;
+  }
+}
+
+/* Responsive para tablets */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .grid-modulos {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 700px;
+  }
+}
