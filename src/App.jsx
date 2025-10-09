@@ -44,7 +44,7 @@ function App() {
               animate={{ y: 0, opacity: 1 }}
               transition={{ delay: 0.2 }}
             >
-              🎨 Mi Mundo de Colores y Formas
+              🎨 Exploradores de números y letras
             </motion.h1>
             
             <div className="grid-modulos">
